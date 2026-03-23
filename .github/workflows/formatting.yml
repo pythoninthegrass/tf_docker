@@ -20,7 +20,7 @@ jobs:
         if: ${{ matrix.engine == 'terraform' }}
 
       - name: Install OpenTofu
-        uses: opentofu/setup-opentofu@v1
+        uses: opentofu/setup-opentofu@v2
         if: ${{ matrix.engine == 'opentofu' }}
 
       - name: Test Formatting

@@ -33,7 +33,7 @@ jobs:
           terraform_version: ${{ matrix.version }}
 
       - name: Install OpenTofu
-        uses: opentofu/setup-opentofu@v1
+        uses: opentofu/setup-opentofu@v2
         if: ${{ matrix.engine == 'opentofu' }}
         with:
           tofu_version: ${{ matrix.version }}
